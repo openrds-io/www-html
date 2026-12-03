@@ -40,6 +40,11 @@
     content: ""; display: inline-block; width: 6px; height: 6px;
     margin: 0 14px; border-radius: 50%; background: #0E62DF; vertical-align: 0.2em;
   }
+  footer.legal {
+    margin-top: 40px; padding: 18px 16px; text-align: center; color: #5B6172;
+    font: 12px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  footer.legal a { color: #5B6172; }
   @media (max-width: 680px) {
     .points { flex-direction: column; align-items: center; line-height: 22px; }
     .points li + li::before { display: none; }
@@ -73,5 +78,7 @@
 <a href="https://github.com/openrds-io">github.com/openrds-io</a></p>
 
 </div>
+<footer class="legal">© 2026 OpenRDS IO · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="#" data-cookie-settings>Cookie settings</a></footer>
+<script src="cookies.js" defer></script>
 </body>
 </html>
