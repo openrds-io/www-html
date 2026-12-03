@@ -25,7 +25,7 @@ a { color: var(--accent); }
   display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink);
   font: 500 18px/1 Montserrat, "Helvetica Neue", Arial, sans-serif;
 }
-.brand img { width: 28px; height: 28px; }
+.brand img { width: 46px; height: 36px; }
 .switch {
   display: inline-flex; padding: 4px; border-radius: 999px; background: #EFEDE6;
   font: 500 13px/1 Montserrat, "Helvetica Neue", Arial, sans-serif;
