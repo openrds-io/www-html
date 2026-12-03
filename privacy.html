@@ -26,9 +26,9 @@
 <div class="hero">
   <div class="eyebrow">Legal</div>
   <h1>Privacy Policy</h1>
-  <p class="lede">What we collect when you visit OpenRDS, why, and the choices you have. We keep it short because we collect very little.</p>
+  <p class="lede">What we collect when you visit our website or use the OpenRDS console, why, and the choices you have. We keep it short because we collect very little.</p>
   <div class="meta">
-    <span>Last updated December 2, 2026</span>
+    <span>Last updated December 3, 2026</span>
   </div>
 </div>
 
@@ -46,7 +46,7 @@
       </div>
       <div class="card">
         <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 4 4 0 0 1-4-4 4 4 0 0 1-4-4z"/><circle cx="9" cy="13" r="1"/><circle cx="14" cy="16" r="1"/></svg></div>
-        <div><strong>No cookies</strong><span>We don't set cookies or track you across sites.</span></div>
+        <div><strong>No tracking</strong><span>Only the cookies needed to sign you in. None for ads or tracking.</span></div>
       </div>
       <div class="card">
         <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
@@ -61,6 +61,7 @@
     <p>Contents</p>
     <ol>
       <li><a href="#who">Who we are</a></li>
+      <li><a href="#database">Your database data</a></li>
       <li><a href="#collect">What we collect</a></li>
       <li><a href="#cookies">Cookies</a></li>
       <li><a href="#use">How we use it</a></li>
@@ -76,36 +77,54 @@
   <article>
     <section id="who">
       <h2>Who we are</h2>
-      <p><strong>OpenRDS IO</strong> ("OpenRDS", "we", "us") operates this website and is responsible for the personal data described here.</p>
+      <p><strong>OpenRDS IO</strong> ("OpenRDS", "we", "us") operates this website and the OpenRDS console, and is responsible for the personal data described here.</p>
+    </section>
+
+    <section id="database">
+      <h2>Your database data</h2>
+      <ul>
+        <li><strong>It's yours.</strong> The data in your databases belongs to you. We don't read it, sell it or use it for anything other than running your databases.</li>
+        <li><strong>Encrypted on the way in and out.</strong> Every connection to your database is encrypted with TLS, so nobody between you and us can read it.</li>
+        <li><strong>Encrypted inside our network too.</strong> Traffic between our own servers, such as replication and backups, is encrypted as well. Your data never travels in the clear.</li>
+        <li><strong>Encrypted on disk.</strong> Everything your database stores is encrypted with AES-256 before it's written to disk. That includes your data, logs, snapshots and backups.</li>
+        <li><strong>The same for every database.</strong> Encryption happens underneath the database, so it works the same way whichever engine you run. It's always on, and you don't need to change your application.</li>
+        <li><strong>Limited access.</strong> Our staff can't see your data unless you ask us to help.</li>
+      </ul>
     </section>
 
     <section id="collect">
       <h2>What we collect</h2>
-      <p><strong>Server logs.</strong> Like nearly every website, the servers that host this site record basic technical details of each request: your IP address, the page requested, the time, your browser type and the referring page. These logs help keep the site running and secure.</p>
-      <p><strong>Cookie-free analytics.</strong> We use <a href="https://plausible.io/data-policy">Plausible Analytics</a> to count visits: pages viewed, the site that referred you, your browser, operating system and device type, and your country. Plausible doesn't use cookies and doesn't store IP addresses. It counts unique visitors with a code that resets every day, so it can't follow you from one day to the next or across other websites. We only see the totals.</p>
+      <p><strong>Server logs.</strong> Like nearly every online service, the servers that host our website and console record basic technical details of each request: your IP address, the page requested, the time, your browser type and the referring page. These logs help keep things running and secure.</p>
+      <p><strong>Cookie-free analytics.</strong> We use <a href="https://plausible.io/data-policy">Plausible Analytics</a> to count visits to our website: pages viewed, the site that referred you, your browser, operating system and device type, and your country. Plausible doesn't use cookies and doesn't store IP addresses. It counts unique visitors with a code that resets every day, so it can't follow you from one day to the next or across other websites. We only see the totals.</p>
       <p><strong>Account details.</strong> When you sign in, we collect the details described under <a href="#accounts">Your account</a>.</p>
     </section>
 
     <section id="cookies">
       <h2>Cookies</h2>
-      <p>Cookies are small files a website stores in your browser. <strong>This website doesn't set any</strong>, and doesn't store anything else in your browser to track you. Our analytics work without them.</p>
-      <div class="note">That's why you won't see a cookie banner here. If that ever changes, we'll ask you first and update this page.</div>
+      <p>Cookies are small files a website stores in your browser. <strong>We use only the ones we need to make things work</strong>, and none for advertising or tracking.</p>
+      <ul>
+        <li><strong>Our website</strong> doesn't set any cookies. Our analytics work without them.</li>
+        <li><strong>Staying signed in.</strong> When you sign in to the console, a cookie keeps you signed in for up to 12 hours.</li>
+        <li><strong>Trusting your browser.</strong> If you choose "Trust this browser" when you sign in, a cookie remembers that choice for 30 days.</li>
+        <li><strong>Remembering your layout.</strong> The console saves small display choices in your browser, such as which sections you left open. These stay in your browser and are never sent to us.</li>
+      </ul>
+      <div class="note">Because we only use cookies that are needed to make things work, you won't see a cookie banner here. If we ever want to use any other kind, we'll ask you first and update this page.</div>
     </section>
 
     <section id="use">
       <h2>How we use it</h2>
       <ul>
-        <li>to run, secure and fix the website;</li>
+        <li>to run, secure and fix our website and console;</li>
         <li>to sign you in and run your account;</li>
-        <li>to understand, in aggregate, how people find and use it;</li>
+        <li>to understand, in aggregate, how people find and use our website;</li>
         <li>to meet legal obligations.</li>
       </ul>
-      <p>Where privacy laws ask for a legal basis, we rely on our legitimate interest in running a secure website and in understanding, in aggregate, how it's used.</p>
+      <p>Where privacy laws ask for a legal basis, we rely on our legitimate interest in running a secure service and in understanding, in aggregate, how it's used.</p>
     </section>
 
     <section id="share">
       <h2>Who we share it with</h2>
-      <p>We don't sell or rent personal data. We share it only with service providers that help us run the site, such as our hosting provider and Plausible Analytics, an EU-based company that hosts its data in the EU, and only for that purpose. We may also disclose information if the law requires it.</p>
+      <p>We don't sell or rent personal data. We share it only with service providers that help us run our website and console, such as our hosting provider and Plausible Analytics, an EU-based company that hosts its data in the EU, and only for that purpose. We may also disclose information if the law requires it.</p>
     </section>
 
     <section id="keep">
@@ -126,7 +145,14 @@
 
     <section id="changes">
       <h2>Changes to this policy</h2>
-      <p>We'll update this policy as OpenRDS grows. The date at the top shows the latest version, and we'll make significant changes clear on the site.</p>
+      <p>We'll update this policy as OpenRDS grows. The date at the top shows the latest version, and we'll make significant changes clear on our website.</p>
+      <p>Whatever changes, some things won't:</p>
+      <ul>
+        <li>we won't sell your data or use it for advertising;</li>
+        <li>we won't start reading the data in your databases;</li>
+        <li>we won't weaken the encryption that protects it;</li>
+        <li>we won't quietly change the rules. If a change affects how we handle your data, we'll tell you before it takes effect.</li>
+      </ul>
     </section>
 
     <section id="contact">
