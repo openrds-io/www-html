@@ -26,7 +26,7 @@
 <div class="hero">
   <div class="eyebrow">Legal</div>
   <h1>Privacy Policy</h1>
-  <p class="lede">What we collect when you visit our website or use the OpenRDS console, why, and the choices you have. We keep it short because we collect very little.</p>
+  <p class="lede">What we collect when you visit our website or use the OpenRDS console, why, and the choices you have. We keep it short because we collect only what we need.</p>
   <div class="meta">
     <span>Last updated December 3, 2026</span>
   </div>
@@ -37,8 +37,8 @@
     <h2>The short version</h2>
     <div class="cards">
       <div class="card">
-        <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18"/><path d="M12 3v18"/><circle cx="12" cy="12" r="9"/></svg></div>
-        <div><strong>Very little data</strong><span>Server logs, cookie-free visitor counts and your sign-in details.</span></div>
+        <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
+        <div><strong>Your databases are yours</strong><span>Encrypted in transit and on disk. We don't read them.</span></div>
       </div>
       <div class="card">
         <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></div>
@@ -50,7 +50,7 @@
       </div>
       <div class="card">
         <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
-        <div><strong>Your account</strong><span>We collect only what we need to sign you in.</span></div>
+        <div><strong>Only what we need</strong><span>Sign-in details, server logs, visitor counts and an activity log you can view.</span></div>
       </div>
     </div>
   </div>
@@ -96,6 +96,7 @@
       <h2>What we collect</h2>
       <p><strong>Server logs.</strong> Like nearly every online service, the servers that host our website and console record basic technical details of each request: your IP address, the page requested, the time, your browser type and the referring page. These logs help keep things running and secure.</p>
       <p><strong>Cookie-free analytics.</strong> We use <a href="https://plausible.io/data-policy">Plausible Analytics</a> to count visits to our website: pages viewed, the site that referred you, your browser, operating system and device type, and your country. Plausible doesn't use cookies and doesn't store IP addresses. It counts unique visitors with a code that resets every day, so it can't follow you from one day to the next or across other websites. We only see the totals.</p>
+      <p><strong>Activity log.</strong> The console keeps a record of administrative actions in your account, such as creating, restarting or deleting a database: what was done, who did it, when, and whether it worked. It's there for you, and you can view it in the console. We don't record the SQL you run: not your queries, not your inserts, updates and deletes, and not your schema changes. If you want that kind of auditing, you can turn on pgAudit for your own PostgreSQL databases.</p>
       <p><strong>Account details.</strong> When you sign in, we collect the details described under <a href="#accounts">Your account</a>.</p>
     </section>
 
@@ -116,6 +117,7 @@
       <ul>
         <li>to run, secure and fix our website and console;</li>
         <li>to sign you in and run your account;</li>
+        <li>to show you what has been done in your account;</li>
         <li>to understand, in aggregate, how people find and use our website;</li>
         <li>to meet legal obligations.</li>
       </ul>
