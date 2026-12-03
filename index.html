@@ -2,21 +2,68 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OpenRDS</title>
 <link rel="icon" href="favicon.ico">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="fonts/montserrat-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url(fonts/montserrat-500-latin.woff2) format("woff2");
+  }
+  .wrap { max-width: 650px; margin: auto; padding: 0 16px; }
+  .card {
+    margin-top: 16px; padding: 10px 1px 15px;
+    background: #FEFEFE; border: 1px solid #ECECEC; border-radius: 14px;
+    text-align: center;
+  }
+  .card img { display: block; width: 100%; height: auto; }
+  .points {
+    list-style: none; margin: 0; padding: 0;
+    display: flex; flex-wrap: wrap; justify-content: center;
+    font: 500 14px/25px Montserrat, "Helvetica Neue", Arial, sans-serif;
+    letter-spacing: 0.04em; color: #0B132C;
+  }
+  .points:first-of-type { margin-top: 14px; }
+  .points:last-of-type { margin-bottom: 4px; }
+  .points li + li::before {
+    content: ""; display: inline-block; width: 6px; height: 6px;
+    margin: 0 14px; border-radius: 50%; background: #0E62DF;
+    vertical-align: 0.2em;
+  }
+  @media (max-width: 680px) {
+    .points { flex-direction: column; align-items: center; line-height: 22px; }
+    .points li + li::before { display: none; }
+    .points:last-of-type { margin-top: 8px; }
+  }
+</style>
 </head>
 <body>
-<table width="650" align="center"><tr><td>
+<div class="wrap">
 
-<p align="center"><img src="openrds-7thcut.png" width="564" height="308" alt="OpenRDS"></p>
+<div class="card">
+  <img src="openrds-top.png" width="1237" height="440" alt="OpenRDS: Managed Relational DBMS Services for PostgreSQL, Oracle, Microsoft SQL Server and MariaDB">
+  <ul class="points">
+    <li>Reliable Performance</li>
+    <li>Deep Technical Expertise</li>
+    <li>Open &amp; Independent</li>
+  </ul>
+  <ul class="points">
+    <li>On-premise</li>
+    <li>Private cloud</li>
+    <li>All Public clouds</li>
+  </ul>
+  <img src="openrds-swoosh.png" width="1237" height="60" alt="">
+</div>
 
 <center><h3>Coming Soon!</h3></center>
 
 <p align="center">Follow along on GitHub:
 <a href="https://github.com/openrds-io">github.com/openrds-io</a></p>
 
-</td></tr></table>
+</div>
 </body>
 </html>

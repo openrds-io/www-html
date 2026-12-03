@@ -1,4 +1,4 @@
-<img src="openrds-7thcut.png" width="564" height="308" alt="OpenRDS">
+<img src="openrds-top.png" width="564" height="201" alt="OpenRDS">
 
 ### Coming Soon!
 
