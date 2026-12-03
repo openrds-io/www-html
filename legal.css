@@ -50,7 +50,6 @@ h1 {
   display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px;
   font: 500 11px/1.4 Montserrat, sans-serif; letter-spacing: .06em; text-transform: uppercase;
 }
-.pill.draft { background: var(--warn-soft); color: var(--warn); }
 
 /* Short version */
 .summary {
@@ -103,7 +102,6 @@ article strong { color: var(--ink); }
   margin: 14px 0; padding: 14px 16px; border-radius: 12px; background: var(--accent-soft);
   color: var(--ink); font-size: 15px;
 }
-.note.soon { background: var(--warn-soft); color: #5A3B00; }
 
 .site-footer {
   border-top: 1px solid var(--line); padding: 22px 24px; text-align: center; font-size: 13px; color: var(--muted);
